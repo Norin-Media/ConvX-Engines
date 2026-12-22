@@ -22,3 +22,7 @@ The Office archive uses an administrative extraction of the [official MSI](https
 ## Optional vector package
 
 ConvX 0.3.1 uses [catalog v2](catalog/v2) for Windows x64, Linux x64 and macOS on Intel and Apple Silicon. It downloads [Inkscape 1.4.4](https://inkscape.org/release/inkscape-1.4.4/) directly from the project on request. [Source](https://gitlab.com/inkscape/inkscape) · [License](licenses/Inkscape.txt). Earlier clients continue to use catalog v1.
+
+## Linux x64 · revision 1
+
+ConvX 0.3.2 installs the same nine optional converters on Linux x64 and Windows x64. [Linux downloads](https://github.com/Norin-Media/ConvX-Engines/releases/tag/linux-x64-r1) include Ubuntu 22.04 dependencies and copyright files. [Build scripts](sources) stage LibreOffice, ImageMagick, FFmpeg, Poppler and Assimp from [Ubuntu](https://launchpad.net/ubuntu/jammy/+sources), [Pandoc](https://github.com/jgm/pandoc/releases/tag/3.15) and [Dasel](https://github.com/TomWright/dasel/releases/tag/v3.12.1). [VTracer](https://github.com/visioncortex/vtracer/releases/tag/1.0.0) and Inkscape downloads come directly from upstream.
