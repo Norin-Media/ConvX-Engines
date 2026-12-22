@@ -18,3 +18,7 @@
 The [license directory](licenses) contains project terms. Each third-party component retains its original license. The ConvX adapter and scripts use the [ConvX license](https://github.com/Norin-Media/ConvX/blob/main/LICENSE).
 
 The Office archive uses an administrative extraction of the [official MSI](https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi) with SHA-256 `ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db`. The archive excludes the installer, help, system folders and optional dictionaries. No source files were modified. See [packaging script](sources/pack-windows.mjs).
+
+## Optional vector package
+
+ConvX 0.3.1 uses [catalog v2](catalog/v2) for Windows x64, Linux x64 and macOS on Intel and Apple Silicon. It downloads [Inkscape 1.4.4](https://inkscape.org/release/inkscape-1.4.4/) directly from the project on request. [Source](https://gitlab.com/inkscape/inkscape) · [License](licenses/Inkscape.txt). Earlier clients continue to use catalog v1.
