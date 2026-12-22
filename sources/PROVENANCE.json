@@ -1,0 +1,27 @@
+{
+  "ffmpeg_version": "9.0.2",
+  "platform": "windows-amd64",
+  "upstream": {
+    "archives": [
+      {
+        "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n9.0.2-39-g7adfbe40dc-win64-gpl-9.0.zip",
+        "sha256": "693f3e224bc184b40524a62ca47526cfebaf2504414021b92fe75f677ad868b9"
+      }
+    ],
+    "ffmpeg_name": "ffmpeg.exe",
+    "ffprobe_name": "ffprobe.exe"
+  },
+  "binary_sha256": {
+    "ffmpeg.exe": "c930b63cb1ee8b7e2eaf9c15161160edd5c9acad34f0303b5855c8eb142a7e8d",
+    "ffprobe.exe": "075848c1bbb8b4e2e0b0ecba06e8ad06c889a8902ed219d6a9f5758c417ca108"
+  },
+  "source_files": [
+    "ffmpeg-9.0.2-btbn-sources-01.zip",
+    "ffmpeg-9.0.2-btbn-sources-02.zip",
+    "ffmpeg-9.0.2-btbn-rust-stdlib-crates.zip",
+    "ffmpeg-9.0.2-btbn-notices.zip",
+    "ffmpeg-9.0.2-btbn-source-lock.json",
+    "ffmpeg-9.0.2-btbn-RESTORE.md"
+  ],
+  "source_manifest_sha256": "1e16bedabc48f4f2d86294e3922723e6519fd4ae15ed49424e7fd68ec4b4d2cf"
+}
